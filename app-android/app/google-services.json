@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "770899669794",
+    "project_id": "smch-patient-mitra",
+    "storage_bucket": "smch-patient-mitra.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:770899669794:android:382a4832136a59b563ab7b",
+        "android_client_info": {
+          "package_name": "com.smch.patientmitra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkDssjqmJyTc2yplSAYAXEOyeRdzzGsrE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
